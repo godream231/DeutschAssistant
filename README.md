@@ -1,12 +1,12 @@
 # Deutsch Assistant
 
-Карманный немецко-русский словарь для чтения бумажных книг на iPhone и iPad с iOS или iPadOS 26 и новее. Камера распознаёт слова на странице, а выбранная языковая модель объясняет их с учётом контекста.
+Deutsch Assistant is a German–Russian dictionary for reading printed books with an iPhone or iPad running iOS or iPadOS 26 or later. Point the camera at a page and tap an unfamiliar word to see what it means in context.
 
-## Как пользоваться
+## How to use it
 
-1. При первом запуске выберите OpenAI или Infercom, введите свой API-ключ и нажмите **Save and start**. Ключ хранится в Keychain этого устройства. Разрешите приложению доступ к камере.
-2. Наведите камеру на страницу. Когда вокруг нужных слов появятся рамки, коснитесь экрана, чтобы зафиксировать изображение. Его можно перемещать одним пальцем и масштабировать двумя.
-3. Коснитесь слова один раз, чтобы увидеть перевод, исходную форму, грамматику и пример. Двойное касание слова переводит всё предложение. Ответ появится вверху экрана.
-4. Чтобы вернуться к камере, быстро проведите пальцем туда-обратно несколько раз.
+1. On first launch, choose OpenAI or Infercom, enter your API key, and tap **Save and start**. The app stores your key in the device’s Keychain. Allow camera access when prompted.
+2. Point the camera at a page. When outlines appear around the words you want to read, tap the screen to freeze the image. Drag to move around the page or pinch to zoom.
+3. Tap a word to see its Russian translation, dictionary form, grammatical details, and a German example. Double-tap a word to translate the whole sentence. Results appear at the top of the screen.
+4. To return to the camera, swipe back and forth quickly a few times with one finger.
 
-Распознавание текста происходит на устройстве. При запросе перевода приложение отправляет выбранному провайдеру распознанный текст с контекстом. Для перевода нужен интернет.
+Text recognition runs on your device. When you request a translation, the app sends the selected text and its surrounding context to your chosen provider. Translations require an internet connection.
